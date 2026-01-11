@@ -1,0 +1,69 @@
+!DOCTYPE html
+html lang=es
+head
+  meta charset=UTF-8
+  titleTe amo Betzabettitle
+  style
+    body {
+      margin 0;
+      overflow hidden;
+      background linear-gradient(180deg, #ff9a9e, #fad0c4);
+      font-family 'Arial', sans-serif;
+    }
+
+    .love {
+      position absolute;
+      bottom -50px;
+      font-size 24px;
+      color #fff;
+      font-weight bold;
+      animation floatUp linear forwards;
+      text-shadow 0 2px 6px rgba(0,0,0,0.3);
+      white-space nowrap;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform translateY(0);
+        opacity 1;
+      }
+      to {
+        transform translateY(-110vh);
+        opacity 0;
+      }
+    }
+  style
+head
+body
+
+script
+  function createLove() {
+    const love = document.createElement(div);
+    love.className = love;
+    love.textContent = Te amo Betzabet ❤️;
+
+     Posición horizontal aleatoria
+    love.style.left = Math.random()  100 + vw;
+
+     Tamaño aleatorio
+    const size = Math.random()  20 + 18;
+    love.style.fontSize = size + px;
+
+     Duración aleatoria (velocidad)
+    const duration = Math.random()  5 + 6;
+    love.style.animationDuration = duration + s;
+
+    document.body.appendChild(love);
+
+     Eliminar después de terminar la animación
+    setTimeout(() = {
+      love.remove();
+    }, duration  1000);
+  }
+
+   Crear muchos constantemente
+  setInterval(createLove, 300);
+script
+
+body
+html
